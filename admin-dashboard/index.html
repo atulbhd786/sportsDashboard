@@ -1,0 +1,1368 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>:: Matches Records ::</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="container-fluid p-0">
+      <div class="d-flex">
+        <div
+          id="sidebar"
+          class="sidebar d-flex flex-column align-items-center pb-3"
+        >
+          <div class="menu-item border-bottom border-bodyColor" id="menuToggle">
+            <img
+              src="images/menu (5) 1.svg"
+              alt="menu-icon"
+              class="w-40 h-40"
+            />
+          </div>
+          <div class="menu-item active">
+            <!-- <a href="">
+                <img src="images/dashboard.svg" alt="dashboard-icon"/>
+            </a> -->
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 28 28"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_1_61)">
+                <path
+                  d="M3.5 15.1667H12.8333V3.5H3.5V15.1667ZM3.5 24.5H12.8333V17.5H3.5V24.5ZM15.1667 24.5H24.5V12.8333H15.1667V24.5ZM15.1667 3.5V10.5H24.5V3.5H15.1667Z"
+                  fill="white"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_61">
+                  <rect width="28" height="28" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 20V10"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 20V4"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 20V14"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M17 21V19C17 17.9391 16.5786 16.9217 15.8284 16.1716C15.0783 15.4214 14.0609 15 13 15H5C3.93913 15 2.92172 15.4214 2.17157 16.1716C1.42143 16.9217 1 17.9391 1 19V21"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 11C11.2091 11 13 9.20914 13 7C13 4.79086 11.2091 3 9 3C6.79086 3 5 4.79086 5 7C5 9.20914 6.79086 11 9 11Z"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M23 21V19C22.9993 18.1137 22.7044 17.2528 22.1614 16.5523C21.6184 15.8519 20.8581 15.3516 20 15.13"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16 3.13C16.8604 3.35031 17.623 3.85071 18.1676 4.55232C18.7122 5.25392 19.0078 6.11683 19.0078 7.005C19.0078 7.89318 18.7122 8.75608 18.1676 9.45769C17.623 10.1593 16.8604 10.6597 16 10.88"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 28 28"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_64)">
+                  <path
+                    d="M3.52333 18.2233C3.43 21.0467 3.89667 23.2867 4.305 23.695C4.71333 24.1033 6.965 24.5817 9.77667 24.4767L3.52333 18.2233Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M15.26 3.82666C12.5417 4.31666 9.67167 5.38999 7.53667 7.53666C5.40167 9.68333 4.31667 12.5417 3.82667 15.26L12.7283 24.1617C15.4583 23.6833 18.3167 22.5983 20.4517 20.4517C22.5867 18.305 23.6717 15.4467 24.1617 12.7283L15.26 3.82666ZM11.55 18.0833L9.91667 16.45L16.45 9.91666L18.0833 11.55L11.55 18.0833Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M24.4767 9.77666C24.57 6.95333 24.1033 4.71333 23.695 4.30499C23.2867 3.89666 21.035 3.41833 18.2233 3.52333L24.4767 9.77666Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_64">
+                    <rect width="28" height="28" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="25"
+                height="25"
+                viewBox="0 0 25 25"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_72)">
+                  <path
+                    d="M24.3882 11.2637L20.6959 10.4371L9.80806 18.8045L8.69396 17.6904L19.8599 9.11048L19.5255 6.16196C19.4849 5.79945 19.199 5.5135 18.838 5.47444L15.6864 5.11661L7.29548 16.2935L6.18139 15.1779L14.6598 3.8822L14.3004 0.693043C14.2785 0.478974 14.1644 0.283656 13.9926 0.155527C13.8207 0.0273983 13.6019 -0.0257282 13.3894 0.0117729L8.97053 0.793046C8.68771 0.843048 8.45645 1.04149 8.36426 1.31337L4.0032 14.3653L2.70472 15.6638L9.33304 22.2921L10.63 20.9952L23.6819 16.6341C23.9475 16.5451 24.146 16.3216 24.2007 16.0466L24.9819 12.1809C25.0679 11.7653 24.8038 11.3574 24.3882 11.2637Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M1.6 16.7701L1.37186 16.9982C-0.454752 18.8264 -0.454752 21.7983 1.37186 23.6265C2.25626 24.5125 3.43442 25 4.68602 25C5.93762 25 7.11578 24.5109 8.00018 23.6265L8.22832 23.3984L1.6 16.7701Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_72">
+                    <rect width="25" height="25" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_79)">
+                  <path
+                    d="M13.8257 11.9949C12.8945 13.3128 11.5856 14.2696 10.1575 14.7778V22.1152H8.22853L8.12174 22.222L8.1495 22.1152H5.06602V14.7778C3.55238 14.239 2.25505 13.2212 1.41375 12.017C1.38736 11.984 0.451591 11.9949 13.8257 11.9949Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M7.48379 0.00393476C2.15583 0.0918189 -1.50881 5.59832 0.610663 10.5834H14.6128C16.7521 5.54454 13.0101 -0.0883719 7.48379 0.00393476Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M17.6864 17.8452C16.0395 18.0986 14.5307 17.8867 13.1252 17.2195C13.1048 17.2399 11.5905 18.7538 11.5689 18.7754C11.5689 16.7303 11.5675 16.8517 11.5722 16.7763C11.6065 16.1285 11.9359 15.5484 12.468 15.2073C12.9864 14.8756 13.4682 14.4922 13.9062 14.065C13.9401 14.0989 14.6252 14.784 17.6864 17.8452Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M14.8387 13.0008L19.2409 17.4039C22.016 16.2839 24.0266 13.5517 23.9997 10.2866C23.9603 5.63922 19.8277 2.15523 15.2659 2.83483C17.2044 5.92739 17.0871 9.99528 14.8387 13.0008Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M21.4121 23.9971C22.8412 23.9971 23.9997 22.8386 23.9997 21.4095C23.9997 19.9804 22.8412 18.8219 21.4121 18.8219C19.983 18.8219 18.8245 19.9804 18.8245 21.4095C18.8245 22.8386 19.983 23.9971 21.4121 23.9971Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_79">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_100)">
+                  <path
+                    d="M20.8205 3.87917C20.6567 4.83873 20.5715 5.83771 20.5715 6.86238C20.5715 7.38437 20.5951 7.89994 20.6383 8.4052C21.5349 8.35462 22.4645 8.32935 23.421 8.32678C22.881 6.65496 21.9845 5.14214 20.8205 3.87917Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M20.0885 3.14971C17.9534 1.19801 15.1137 0.00534058 12.0002 0.00534058C11.306 0.00534058 10.6267 0.0679176 9.96452 0.181494C13.0656 1.83662 15.5508 4.89099 17.0975 8.7425C17.9603 8.62635 18.8542 8.5325 19.7817 8.4635C19.7375 7.93978 19.7144 7.40537 19.7144 6.8628C19.7144 5.57924 19.8434 4.33342 20.0885 3.14971Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M16.5464 9.68359C15.2547 9.87817 14.0398 10.1242 12.8968 10.4108C13.7183 12.2318 14.1863 14.3052 14.1863 16.505C14.1863 19.3618 13.5486 21.9293 12.3461 23.9946C13.3618 23.965 14.3689 23.8103 15.3452 23.527C16.0163 23.3325 16.6686 23.0783 17.2956 22.7698C17.3599 22.7381 17.4229 22.7046 17.4867 22.6716L17.5857 22.1668C17.7893 20.8888 17.9997 19.5671 17.9997 18.2193C17.9997 15.1512 17.482 12.246 16.5464 9.68359Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M23.6619 9.1835C22.6526 9.18134 21.6759 9.20576 20.7347 9.25807C21.111 12.0249 22.1199 14.3772 23.4699 15.5335C23.814 14.4176 24 13.2326 24 12.0052C24 11.0332 23.8808 10.0891 23.6619 9.1835Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M3.04368 4.291C2.97384 4.291 2.90484 4.28716 2.83495 4.285C1.46824 5.90971 0.526256 7.88578 0.165419 10.0295C0.164153 10.0385 0.162419 10.0471 0.160685 10.0561C0.11142 10.3526 0.0754206 10.6526 0.048421 10.9548C0.0441555 11.004 0.0406868 11.0542 0.037265 11.1035C0.0145779 11.4021 0 11.7021 0 12.0051C0 13.2458 0.189419 14.4432 0.540412 15.5699C2.9931 13.4999 6.59088 11.283 11.6634 9.85375C9.82698 6.50881 6.65046 4.291 3.04368 4.291Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M8.62569 0.49176C8.61369 0.495182 8.60169 0.498182 8.59011 0.502026C8.30085 0.587759 8.01712 0.684179 7.73813 0.790443C7.69697 0.806286 7.65628 0.82302 7.61513 0.838863C7.3374 0.948127 7.06356 1.0647 6.79741 1.19328C6.79014 1.1967 6.78325 1.20054 6.77599 1.20444C6.52226 1.32743 6.27542 1.46159 6.03285 1.60169C5.98269 1.63085 5.93211 1.65869 5.882 1.68827C5.64501 1.82927 5.41359 1.97842 5.18775 2.13442C5.14275 2.16568 5.0986 2.19784 5.05402 2.22957C4.56976 2.57504 4.11251 2.95345 3.68694 3.36402C3.67278 3.37776 3.65867 3.39102 3.64409 3.40476C3.62867 3.41976 3.61536 3.43602 3.59994 3.45102C7.36145 3.66917 10.6365 6.08671 12.5119 9.62665C13.6759 9.32881 14.9136 9.0725 16.2289 8.86808C14.599 4.91242 11.9346 1.87647 8.62569 0.49176Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M19.8729 9.31506C19.0235 9.37764 18.2019 9.46122 17.4087 9.56406C18.3417 12.1783 18.8572 15.12 18.8572 18.2198C18.8572 19.5663 18.6614 20.8571 18.4625 22.1085C20.5757 20.7521 22.2365 18.7529 23.1677 16.3876C21.504 15.1461 20.2904 12.4933 19.8729 9.31506Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M12.0594 10.632C6.86946 12.0682 3.25668 14.3468 0.851139 16.4335C2.54011 20.6711 6.57504 23.7281 11.3445 23.9865C12.6401 21.9885 13.3297 19.4116 13.3297 16.5051C13.3296 14.3772 12.868 12.3759 12.0594 10.632ZM4.55434 19.1969C4.47508 19.2603 4.38035 19.2912 4.2865 19.2912C4.16093 19.2912 4.03666 19.2363 3.95177 19.1304C3.85535 19.0108 3.74993 18.8849 3.64062 18.755C3.27679 18.3218 2.86448 17.831 2.61764 17.3408C2.51091 17.1295 2.59622 16.8719 2.80748 16.7652C3.01874 16.658 3.27632 16.7438 3.38305 16.955C3.58489 17.3562 3.96331 17.8062 4.29677 18.2034C4.41035 18.3384 4.52003 18.4696 4.62034 18.5943C4.76865 18.779 4.73865 19.0486 4.55434 19.1969ZM9.40568 22.001C9.34484 22.1792 9.17853 22.2915 8.99985 22.2915C8.954 22.2915 8.90769 22.2838 8.86185 22.2684C7.9876 21.9705 7.11503 21.5346 6.19489 20.9364C5.9969 20.8066 5.94074 20.5412 6.06932 20.3428C6.19832 20.1444 6.46358 20.0883 6.66246 20.2172C7.52218 20.7765 8.33217 21.1815 9.13827 21.4566C9.36242 21.533 9.48199 21.7768 9.40568 22.001Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_100">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_93)">
+                  <path
+                    d="M10.874 0.0463181C8.18919 0.296678 5.56832 1.45232 3.50856 3.51091C1.44881 5.5689 0.294335 8.18977 0.0445614 10.8781C2.9926 11.2199 6.12709 12.7267 8.70046 15.3001C11.275 17.8741 12.7836 21.0109 13.1225 23.9566C15.8149 23.7068 18.4293 22.5518 20.4909 20.4944C22.55 18.437 23.7033 15.8149 23.9519 13.1272C21.0109 12.786 17.8712 11.2791 15.2978 8.70515C12.7262 6.13177 11.2176 2.99436 10.874 0.0463181Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M24 11.6385C23.9126 8.68639 22.7447 5.76181 20.4944 3.50856C18.2429 1.25532 15.3148 0.0914665 12.3626 0C12.6945 2.57807 14.0636 5.34845 16.3584 7.64391C18.6533 9.93936 21.4202 11.3061 24 11.6385Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M0.000585556 12.3656C0.0873615 15.3165 1.25591 18.2417 3.50856 20.4938C5.75946 22.7447 8.68404 23.9144 11.6356 24C11.3037 21.4255 9.93643 18.6568 7.64039 16.3614C5.34669 14.0671 2.57689 12.6998 0.000585556 12.3656Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_93">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+          <div class="menu-item">
+            <a href="">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_1_100)">
+                  <path
+                    d="M20.8205 3.87917C20.6567 4.83873 20.5715 5.83771 20.5715 6.86238C20.5715 7.38437 20.5951 7.89994 20.6383 8.4052C21.5349 8.35462 22.4645 8.32935 23.421 8.32678C22.881 6.65496 21.9845 5.14214 20.8205 3.87917Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M20.0885 3.14971C17.9534 1.19801 15.1137 0.00534058 12.0002 0.00534058C11.306 0.00534058 10.6267 0.0679176 9.96452 0.181494C13.0656 1.83662 15.5508 4.89099 17.0975 8.7425C17.9603 8.62635 18.8542 8.5325 19.7817 8.4635C19.7375 7.93978 19.7144 7.40537 19.7144 6.8628C19.7144 5.57924 19.8434 4.33342 20.0885 3.14971Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M16.5464 9.68359C15.2547 9.87817 14.0398 10.1242 12.8968 10.4108C13.7183 12.2318 14.1863 14.3052 14.1863 16.505C14.1863 19.3618 13.5486 21.9293 12.3461 23.9946C13.3618 23.965 14.3689 23.8103 15.3452 23.527C16.0163 23.3325 16.6686 23.0783 17.2956 22.7698C17.3599 22.7381 17.4229 22.7046 17.4867 22.6716L17.5857 22.1668C17.7893 20.8888 17.9997 19.5671 17.9997 18.2193C17.9997 15.1512 17.482 12.246 16.5464 9.68359Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M23.6619 9.1835C22.6526 9.18134 21.6759 9.20576 20.7347 9.25807C21.111 12.0249 22.1199 14.3772 23.4699 15.5335C23.814 14.4176 24 13.2326 24 12.0052C24 11.0332 23.8808 10.0891 23.6619 9.1835Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M3.04368 4.291C2.97384 4.291 2.90484 4.28716 2.83495 4.285C1.46824 5.90971 0.526256 7.88578 0.165419 10.0295C0.164153 10.0385 0.162419 10.0471 0.160685 10.0561C0.11142 10.3526 0.0754206 10.6526 0.048421 10.9548C0.0441555 11.004 0.0406868 11.0542 0.037265 11.1035C0.0145779 11.4021 0 11.7021 0 12.0051C0 13.2458 0.189419 14.4432 0.540412 15.5699C2.9931 13.4999 6.59088 11.283 11.6634 9.85375C9.82698 6.50881 6.65046 4.291 3.04368 4.291Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M8.62569 0.49176C8.61369 0.495182 8.60169 0.498182 8.59011 0.502026C8.30085 0.587759 8.01712 0.684179 7.73813 0.790443C7.69697 0.806286 7.65628 0.82302 7.61513 0.838863C7.3374 0.948127 7.06356 1.0647 6.79741 1.19328C6.79014 1.1967 6.78325 1.20054 6.77599 1.20444C6.52226 1.32743 6.27542 1.46159 6.03285 1.60169C5.98269 1.63085 5.93211 1.65869 5.882 1.68827C5.64501 1.82927 5.41359 1.97842 5.18775 2.13442C5.14275 2.16568 5.0986 2.19784 5.05402 2.22957C4.56976 2.57504 4.11251 2.95345 3.68694 3.36402C3.67278 3.37776 3.65867 3.39102 3.64409 3.40476C3.62867 3.41976 3.61536 3.43602 3.59994 3.45102C7.36145 3.66917 10.6365 6.08671 12.5119 9.62665C13.6759 9.32881 14.9136 9.0725 16.2289 8.86808C14.599 4.91242 11.9346 1.87647 8.62569 0.49176Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M19.8729 9.31506C19.0235 9.37764 18.2019 9.46122 17.4087 9.56406C18.3417 12.1783 18.8572 15.12 18.8572 18.2198C18.8572 19.5663 18.6614 20.8571 18.4625 22.1085C20.5757 20.7521 22.2365 18.7529 23.1677 16.3876C21.504 15.1461 20.2904 12.4933 19.8729 9.31506Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M12.0594 10.632C6.86946 12.0682 3.25668 14.3468 0.851139 16.4335C2.54011 20.6711 6.57504 23.7281 11.3445 23.9865C12.6401 21.9885 13.3297 19.4116 13.3297 16.5051C13.3296 14.3772 12.868 12.3759 12.0594 10.632ZM4.55434 19.1969C4.47508 19.2603 4.38035 19.2912 4.2865 19.2912C4.16093 19.2912 4.03666 19.2363 3.95177 19.1304C3.85535 19.0108 3.74993 18.8849 3.64062 18.755C3.27679 18.3218 2.86448 17.831 2.61764 17.3408C2.51091 17.1295 2.59622 16.8719 2.80748 16.7652C3.01874 16.658 3.27632 16.7438 3.38305 16.955C3.58489 17.3562 3.96331 17.8062 4.29677 18.2034C4.41035 18.3384 4.52003 18.4696 4.62034 18.5943C4.76865 18.779 4.73865 19.0486 4.55434 19.1969ZM9.40568 22.001C9.34484 22.1792 9.17853 22.2915 8.99985 22.2915C8.954 22.2915 8.90769 22.2838 8.86185 22.2684C7.9876 21.9705 7.11503 21.5346 6.19489 20.9364C5.9969 20.8066 5.94074 20.5412 6.06932 20.3428C6.19832 20.1444 6.46358 20.0883 6.66246 20.2172C7.52218 20.7765 8.33217 21.1815 9.13827 21.4566C9.36242 21.533 9.48199 21.7768 9.40568 22.001Z"
+                    fill="white"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_1_100">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+          </div>
+
+          <div class="mt-auto">
+            <button class="btn btn-light rounded-circle">+</button>
+          </div>
+        </div>
+
+        <div id="mainContent" class="flex-grow-1">
+          <button
+            id="expandBtn"
+            class="btn btn-light position-fixed d-none bg-transparent border-0"
+          >
+            <img src="images/next.png" alt="right-arrow" class="w-20" />
+          </button>
+
+          <header>
+            <div class="d-flex justify-content-between align-items-center p-3">
+              <ul class="nav">
+                <li class="nav-item">
+                  <a class="nav-link text-white active">Live Match</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white">Scorecard</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white">Commentary</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white">Players</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-white">My Matches</a>
+                </li>
+              </ul>
+
+              <div class="d-flex align-items-center gap-3">
+                <div class="inputSearchBox position-relative">
+                  <input
+                    type="text"
+                    class="form-control bg-transparent border p-2 px-3 text-white rounded-pill"
+                    placeholder="Search Matches, Players, Stats ..."
+                    style="width: 410px"
+                  />
+                  <img
+                    src="images/search.svg"
+                    alt="search-icon"
+                    class="searchIconImg cursor-pointer position-absolute"
+                  />
+                </div>
+                <div class="notificationSection px-2">
+                  <span class="notificationIcon">
+                    <a href="">
+                      <img src="images/bell.svg" alt="bell" />
+                    </a>
+                  </span>
+                  <span class="notificationIcon">
+                    <a href="">
+                      <img src="images/envelop.svg" alt="envelop" />
+                    </a>
+                  </span>
+                  <span class="notificationIcon">
+                    <a href="">
+                      <img src="images/heart.svg" alt="heart" />
+                    </a>
+                  </span>
+                </div>
+
+                <div class="dropdown">
+                  <a
+                    href="#"
+                    class="d-flex align-items-center text-decoration-none dropdown-toggle"
+                    id="userDropdown"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    <!-- User Icon -->
+                    <img
+                      src="images/Ellipse 1.svg"
+                      alt="user"
+                      width="32"
+                      height="32"
+                      class="rounded-circle me-2"
+                    />
+
+                    <!-- User Name -->
+                    <strong class="text-white">Jane Doe</strong>
+                  </a>
+
+                  <!-- Dropdown Menu -->
+                  <ul
+                    class="dropdown-menu dropdown-menu-end shadow"
+                    aria-labelledby="userDropdown"
+                  >
+                    <li>
+                      <a
+                        class="dropdown-item d-flex align-items-center"
+                        href="#"
+                      >
+                        My Profile
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        class="dropdown-item d-flex align-items-center"
+                        href="#"
+                      >
+                        Settings
+                      </a>
+                    </li>
+
+                    <li><hr class="dropdown-divider" /></li>
+
+                    <li>
+                      <a
+                        class="dropdown-item text-danger d-flex align-items-center"
+                        href="#"
+                      >
+                        Logout
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <div class="row px-3">
+            <div class="col-md-4">
+              <div>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <h2 class="medium fs-22 mb-0">Live Matches</h2>
+                  <div class="d-flex gap-3">
+                    <span class="rightsideArrow">
+                      <a href="">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M19 12L5 12"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M12 19L5 12L12 5"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </a>
+                    </span>
+                    <span class="rightsideArrow">
+                      <a href="">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          class="rotateImage"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M19 12L5 12"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M12 19L5 12L12 5"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </a>
+                    </span>
+                  </div>
+                </div>
+                <div
+                  class="card bg-transparent border-box text-white mb-3 mt-4 rounded-3"
+                >
+                  <div class="match-card-box text-center">
+                    <div class="text-secondary mb-2 fs-14 medium">
+                      Premier League
+                    </div>
+
+                    <div
+                      class="d-flex justify-content-evenly align-items-center mb-3"
+                    >
+                      <div class="text-center">
+                        <img
+                          src="images/manchester.svg"
+                          class="team-logo mb-2"
+                        />
+                        <div class="cityName">Chelsea</div>
+                      </div>
+
+                      <div>
+                        <div class="score">1 : 2</div>
+                        <div class="text-secondary">
+                          <span class="time-dot"></span> 49:30
+                        </div>
+                      </div>
+
+                      <div class="text-center">
+                        <img
+                          src="images/leicher-city.svg"
+                          class="team-logo mb-2"
+                        />
+                        <div class="cityName">Leicester C</div>
+                      </div>
+                    </div>
+
+                    <div class="row g-3 mt-3">
+                      <div class="col-4">
+                        <div class="odd-box">1.8</div>
+                      </div>
+                      <div class="col-4">
+                        <div class="odd-box">2.1</div>
+                      </div>
+                      <div class="col-4">
+                        <div class="odd-box">1.3</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-transparent text-white mb-4">
+                <div class="d-flex justify-content-between my-3 mt-4">
+                  <div>
+                    <span class="me-2">
+                      <img src="images/eng-flag.svg" />
+                    </span>
+                    <span class="fs-18 medium"> Premier League </span>
+                    <span class="fs-14 ms-2"> England </span>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <span class="downRight">
+                      <a href="">
+                        <img src="images/down-arrow.svg" />
+                      </a>
+                    </span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <table class="pointsTable table table-dark table-sm">
+                    <thead>
+                      <tr>
+                        <th>Team</th>
+                        <th>D</th>
+                        <th>L</th>
+                        <th>Ga</th>
+                        <th>Gd</th>
+                        <th>Pts</th>
+                      </tr>
+                    </thead>
+
+                    <tbody>
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Liverpool
+                        </td>
+                        <td>6</td>
+                        <td>2</td>
+                        <td>21</td>
+                        <td>16</td>
+                        <td>33</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/manchester.svg" width="24" />
+                          Man United
+                        </td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>24</td>
+                        <td>9</td>
+                        <td>33</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Leicester City
+                        </td>
+                        <td>2</td>
+                        <td>5</td>
+                        <td>21</td>
+                        <td>10</td>
+                        <td>32</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/manchester.svg" width="24" />
+                          Villarreal
+                        </td>
+                        <td>8</td>
+                        <td>2</td>
+                        <td>10</td>
+                        <td>16</td>
+                        <td>32</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Villarreal
+                        </td>
+                        <td>8</td>
+                        <td>2</td>
+                        <td>10</td>
+                        <td>16</td>
+                        <td>32</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="bg-transparent text-white mb-4">
+                <div class="d-flex justify-content-between my-3 mt-4">
+                  <div>
+                    <span class="me-2">
+                      <img src="images/eng-flag.svg" />
+                    </span>
+                    <span class="fs-18 medium"> La Liga </span>
+                    <span class="fs-14 ms-2"> Spain </span>
+                  </div>
+                  <div class="d-flex justify-content-between">
+                    <span class="downRight">
+                      <a href="">
+                        <img src="images/down-arrow.svg" />
+                      </a>
+                    </span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <table class="pointsTable table table-dark table-sm">
+                    <thead>
+                      <tr>
+                        <th>Team</th>
+                        <th>D</th>
+                        <th>L</th>
+                        <th>Ga</th>
+                        <th>Gd</th>
+                        <th>Pts</th>
+                      </tr>
+                    </thead>
+
+                    <tbody>
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Liverpool
+                        </td>
+                        <td>6</td>
+                        <td>2</td>
+                        <td>21</td>
+                        <td>16</td>
+                        <td>33</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/manchester.svg" width="24" />
+                          Man United
+                        </td>
+                        <td>3</td>
+                        <td>3</td>
+                        <td>24</td>
+                        <td>9</td>
+                        <td>33</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Leicester City
+                        </td>
+                        <td>2</td>
+                        <td>5</td>
+                        <td>21</td>
+                        <td>10</td>
+                        <td>32</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/manchester.svg" width="24" />
+                          Villarreal
+                        </td>
+                        <td>8</td>
+                        <td>2</td>
+                        <td>10</td>
+                        <td>16</td>
+                        <td>32</td>
+                      </tr>
+
+                      <tr>
+                        <td class="d-flex align-items-center gap-2">
+                          <img src="images/idezia.svg" width="24" />
+                          Villarreal
+                        </td>
+                        <td>8</td>
+                        <td>2</td>
+                        <td>10</td>
+                        <td>16</td>
+                        <td>32</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <div class="tredingBox px-3 py-2">
+                <div
+                  class="d-flex justify-content-between align-items-center my-3"
+                >
+                  <h2 class="medium fs-22 mb-0">Trending Box</h2>
+                  <div class="d-flex gap-3">
+                    <span class="rightsideArrow">
+                      <a href="">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M19 12L5 12"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M12 19L5 12L12 5"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </a>
+                    </span>
+                    <span class="rightsideArrow">
+                      <a href="">
+                        <svg
+                          width="24"
+                          height="24"
+                          viewBox="0 0 24 24"
+                          class="rotateImage"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M19 12L5 12"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                          <path
+                            d="M12 19L5 12L12 5"
+                            stroke="white"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                          />
+                        </svg>
+                      </a>
+                    </span>
+                  </div>
+                </div>
+                <div
+                  class="card bg-transparent border-box text-white mb-3 mt-4 rounded-3"
+                >
+                  <div class="match-card-box text-center">
+                    <div class="text-secondary mb-2 fs-14 medium">
+                      Premier League
+                    </div>
+
+                    <div
+                      class="d-flex justify-content-evenly align-items-center mb-3"
+                    >
+                      <div class="text-center">
+                        <img
+                          src="images/manchester.svg"
+                          class="team-logo mb-2"
+                        />
+                        <div class="cityName">Chelsea</div>
+                      </div>
+
+                      <div>
+                        <div class="score">1 : 2</div>
+                        <div class="text-secondary">
+                          <span class="time-dot"></span> 49:30
+                        </div>
+                      </div>
+
+                      <div class="text-center">
+                        <img
+                          src="images/leicher-city.svg"
+                          class="team-logo mb-2"
+                        />
+                        <div class="cityName">Leicester C</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-8">
+              <div class="banner p-4 mb-3 mt-4 pb-0">
+                <div class="row align-items-center">
+                  <div class="col-md-4">
+                    <div class="playerImage">
+                      <img src="images/Group-12.png" class="img-fluid" />
+                    </div>
+                  </div>
+
+                  <div class="col-md-4 text-center">
+                    <div class="teamsText">
+                      <h2 class="text-uppercase teamFirst">Barcelona</h2>
+                      <div class="lineBox position-relative">
+                        <img
+                          src="images//Vector 3.svg"
+                          class="vector3 position-absolute"
+                        />
+                        <img
+                          src="images/Vector 1.svg"
+                          class="Vector1 position-absolute"
+                        />
+                        <img
+                          src="images/Vector 2.svg"
+                          class="Vector2 position-absolute"
+                        />
+                      </div>
+                      <h2 class="text-uppercase teamSecond mt-4">
+                        Real Mardid
+                      </h2>
+                    </div>
+
+                    <div
+                      class="teamsFlag my-4 d-flex gap-3 align-items-center justify-content-center"
+                    >
+                      <span>
+                        <img src="images/barcelona.svg" alt="" />
+                      </span>
+                      <span> vs </span>
+                      <span>
+                        <img src="images/idezia.svg" alt="" />
+                      </span>
+                    </div>
+
+                    <div
+                      class="scheduleBox d-flex gap-4 align-items-center justify-content-center"
+                    >
+                      <span
+                        class="d-flex justify-content-center align-items-center"
+                      >
+                        <img src="images/clock.png" alt="time" />
+                        <span class="ps-2">5:00 PM</span>
+                      </span>
+
+                      <span
+                        class="d-flex justify-content-center align-items-center"
+                      >
+                        <img src="images/pin.png" alt="location" />
+                        <span class="ps-1">Spain</span>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="col-md-4 text-center position-relative">
+                    <div class="machesDiscount position-absolute">
+                      <p class="fs-24 medium text-left">
+                        Up To $50 <br />
+                        Free Matched
+                      </p>
+                      <button class="btn btn-light rounded-prill">
+                        Join Now
+                        <img src="images/right-arrow.svg" class="w-15" />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="container">
+                <div class="headers">
+                  <h2 class="fs-18">Latest Matches</h2>
+                  <div class="filters">
+                    <span>Filter :</span>
+                    <select>
+                      <option>Football</option>
+                    </select>
+                    <select>
+                      <option>Anywhere</option>
+                    </select>
+                    <a href="#">View All</a>
+                  </div>
+                </div>
+
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+
+                <div class="match-card-table">
+                  <div class="teams">
+                    <div class="team">
+                      <img src="images/barcelona.svg" />
+                      <span>Barcelona</span>
+                    </div>
+
+                    <div class="vs">VS</div>
+
+                    <div class="team">
+                      <img src="images/titans.svg" />
+                      <span>Real Madrid</span>
+                    </div>
+                  </div>
+
+                  <div class="details">
+                    <span
+                      ><img src="images/clock.png" alt="time" /> 5:00 PM</span
+                    >
+                    <span
+                      ><img src="images/pin.png" alt="location" /> Spain</span
+                    >
+                  </div>
+
+                  <div class="actions">
+                    <span class="fav">
+                      <img src="images/red-heart.svg" />
+                    </span>
+                    <a href="#">View Details →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
